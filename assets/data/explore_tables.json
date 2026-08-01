@@ -1,0 +1,79 @@
+{
+  "advisory": [
+    {
+      "id": "research",
+      "name": "Research",
+      "asset": ["Commercial, residential, industrial, healthcare", "Development land", "Specialized areas like education and infrastructure"],
+      "services": ["Quarterly Market Report", "Specific Market Study", "Conceptual Development Recommendation (CDR)"],
+      "clientNeed": ["Market study", "Tailored research per request", "Market entry", "Project development advisory"]
+    },
+    {
+      "id": "valuation",
+      "name": "Valuation",
+      "asset": ["Commercial, residential, industrial, healthcare", "Development land"],
+      "services": ["Valuation", "Feasibility Study", "Pricing/Market rent Review"],
+      "clientNeed": ["Financing/mortgage", "M&A", "Reporting/internal decision making"]
+    },
+    {
+      "id": "banking-corporate",
+      "name": "Banking & Corporate",
+      "asset": ["Commercial, industrial, residential", "Development land", "Business entities", "Plant & Machinery"],
+      "services": ["Mortgage Valuation", "Plant & Machinery Valuations", "Due Diligence Report"],
+      "clientNeed": ["Financing/mortgage", "Reporting/internal decision making"]
+    },
+    {
+      "id": "property-management",
+      "name": "Property Management",
+      "asset": ["Commercial, residential, industrial"],
+      "services": {
+        "heading": "Operational Consultancy Property Management",
+        "items": ["Team/SOP/System setup", "Full operational Management", "Technical & Risk Management", "Finance Management & Reporting"]
+      },
+      "clientNeed": ["Operational readiness", "Efficient asset operations", "Risk & cost optimization", "Asset value enhancement", "Performance transparency"]
+    },
+    {
+      "id": "hotel-advisory",
+      "name": "Hotel Advisory",
+      "asset": ["Hotels, resorts, serviced apartments", "Branded residences, condotels, and vacation villas"],
+      "services": ["Hotel Operation Review", "Feasibility Study", "Market Study", "Operator Selector"],
+      "clientNeed": ["Market update", "Project development advisory", "Efficient asset operations"]
+    },
+    {
+      "id": "savills-place",
+      "name": "Savills Place",
+      "asset": ["Commercial, industrial, residential", "Development land"],
+      "services": ["Placemaking", "Brand Development", "Collateral Production", "Event Management", "Property Awards Consultancy", "PR & Communication"],
+      "clientNeed": ["Build destination identity", "Drive sales & leasing", "Increase customer engagement", "Sustain market visibility", "Reposition mature assets"]
+    }
+  ],
+  "brokerage": [
+    {
+      "id": "commercial-leasing",
+      "name": "Commercial Leasing",
+      "assetType": ["Retails", "Offices"],
+      "services": ["Lease"],
+      "clientNeed": ["Relocation & new site advisory", "Lease renewal & negotiation", "Workplace strategy & optimization"]
+    },
+    {
+      "id": "residential-sales",
+      "name": "Residential Sales",
+      "assetType": ["Apartment", "Villa", "Townhouse", "Shophouse", "Penthouse"],
+      "services": ["Buy", "Sell", "Rent"],
+      "clientNeed": ["Project primary sales", "Secondary residential brokerage"]
+    },
+    {
+      "id": "investment",
+      "name": "Investment",
+      "assetType": ["Commercial, Industrial, Hotel"],
+      "services": ["Buy", "Sell"],
+      "clientNeed": ["Present seller/buyer: Support about pricing", "Marketing/find opportunities", "Support about negotiation"]
+    },
+    {
+      "id": "industrial-services",
+      "name": "Industrial Services",
+      "assetType": ["Industrial land", "Factory", "Warehouse", "Logistics land"],
+      "services": ["Buy", "Sell", "Lease"],
+      "clientNeed": ["Industrial leasing & brokerage, tenant & landlord advisory"]
+    }
+  ]
+}

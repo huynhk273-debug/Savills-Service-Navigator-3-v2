@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cao-thi-thanh-huong",
+    "name": "Cao Thi Thanh Huong",
+    "position": "Associate Director",
+    "businessUnit": "research",
+    "businessUnitLabel": "Research",
+    "email": "CThiThanhHuong@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/cao-thi-thanh-huong.jpg"
+  },
+  {
+    "id": "do-thi-thu-giang",
+    "name": "Do Thi Thu Giang",
+    "position": "National Head",
+    "businessUnit": "valuation",
+    "businessUnitLabel": "Valuation & Feasibility",
+    "email": "DThiThuGiang@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/do-thi-thu-giang.jpg"
+  },
+  {
+    "id": "mai-thi-thanh-thao",
+    "name": "Mai Thi Thanh Thao",
+    "position": "Associate Director",
+    "businessUnit": "banking-corporate",
+    "businessUnitLabel": "Banking & Corporate Service",
+    "email": "MThanhThao@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/mai-thi-thanh-thao.jpg"
+  },
+  {
+    "id": "tran-minh-ai",
+    "name": "Tran Minh Ai",
+    "position": "National Head",
+    "businessUnit": "property-management",
+    "businessUnitLabel": "Property Management",
+    "email": "TMinhAi@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/tran-minh-ai.jpg"
+  },
+  {
+    "id": "mauro-gasparotti",
+    "name": "Mauro Gasparotti",
+    "position": "Senior Director",
+    "businessUnit": "hotel-advisory",
+    "businessUnitLabel": "Savills Hotels",
+    "email": "MGasparotti@savills.asia",
+    "teams": true,
+    "photo": "assets/img/contacts/mauro-gasparotti.jpg"
+  },
+  {
+    "id": "trinh-thi-yen",
+    "name": "Trinh Thi Yen",
+    "position": "Head of Marketing and Communications",
+    "businessUnit": "savills-place",
+    "businessUnitLabel": "Place",
+    "email": "TThiYen@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/trinh-thi-yen.jpg"
+  },
+  {
+    "id": "tu-thi-hong-an",
+    "name": "Tu Thi Hong An",
+    "position": "Senior Director",
+    "businessUnit": "commercial-leasing",
+    "businessUnitLabel": "Commercial Leasing",
+    "email": "TThiHongAn@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/tu-thi-hong-an.jpg"
+  },
+  {
+    "id": "do-thi-huong",
+    "name": "Do Thi Huong",
+    "position": "National Head",
+    "businessUnit": "residential-sales",
+    "businessUnitLabel": "Residential Sales",
+    "email": "DThiHuong@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/do-thi-huong.jpg"
+  },
+  {
+    "id": "su-ngoc-khuong",
+    "name": "Su Ngoc Khuong",
+    "position": "Senior Director",
+    "businessUnit": "investment",
+    "businessUnitLabel": "Investment",
+    "email": "SNgocKhuong@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/su-ngoc-khuong.jpg"
+  },
+  {
+    "id": "john-campbell",
+    "name": "John Campbell",
+    "position": "Director",
+    "businessUnit": "industrial-services",
+    "businessUnitLabel": "Industrial Services",
+    "email": "JCampbell@savills.com.vn",
+    "teams": true,
+    "photo": "assets/img/contacts/john-campbell.jpg"
+  }
+]

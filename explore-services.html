@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Services | Cross-Selling Navigator</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/img/savills-logo.png" alt="Savills" class="brand-badge">
+    <span class="brand-name">Cross-Selling<br>Navigator</span>
+  </a>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="explore-services.html" class="active">Explore Services</a>
+    <a href="service-navigator.html">Service Navigator</a>
+    <a href="contact-directory.html">Contact directory</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1 class="section-title with-bar">Explore all services</h1>
+
+  <div class="overview-panel">
+    <div class="overview-col left">
+      <h3>Advisory</h3>
+      <ul>
+        <li><span class="overview-icon">📊</span> Valuation</li>
+        <li><span class="overview-icon">🏦</span> Banking & Corporate</li>
+        <li><span class="overview-icon">🔍</span> Research</li>
+        <li><span class="overview-icon">🏨</span> Hotel Advisory</li>
+        <li><span class="overview-icon">🏢</span> Property Management</li>
+        <li><span class="overview-icon">📍</span> Savills Place</li>
+      </ul>
+    </div>
+    <div class="overview-center"><img src="assets/img/cube.png" alt="Savills"></div>
+    <div class="overview-col right">
+      <h3>Brokerage</h3>
+      <ul>
+        <li>Residential Sales <span class="overview-icon">🏠</span></li>
+        <li>Commercial Leasing <span class="overview-icon">🏢</span></li>
+        <li>Industrial <span class="overview-icon">🏭</span></li>
+        <li>Investment <span class="overview-icon">🌐</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="category-label"><span class="arrow-badge">↘</span> ADVISORY</h2>
+  <div id="advisory-tables"></div>
+
+  <h2 class="category-label"><span class="arrow-badge">↘</span> BROKERAGE</h2>
+  <div id="brokerage-tables"></div>
+</main>
+
+<footer class="site-footer">Savills Vietnam — Internal Cross-Selling Navigator (MVP)</footer>
+
+<script src="assets/js/data-loader.js"></script>
+<script>
+function renderCell(items) {
+  if (Array.isArray(items)) {
+    return `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>`;
+  }
+  // object with heading + items (Property Management services)
+  return `<div class="services-heading">${items.heading}</div><ul>${items.items.map(i => `<li>${i}</li>`).join('')}</ul>`;
+}
+
+function renderTableGroup(units, sourceKey) {
+  // chunk into groups of up to 3 columns like the mockup
+  const chunks = [];
+  for (let i = 0; i < units.length; i += 3) chunks.push(units.slice(i, i + 3));
+
+  return chunks.map(group => {
+    const cols = group.length;
+    const assetKey = sourceKey === 'advisory' ? 'asset' : 'assetType';
+    return `
+    <div class="table-grid" style="--cols:${cols}">
+      <div class="row-label"></div>
+      ${group.map(u => `<div class="col-header" id="${u.id}">${u.name.toUpperCase()}</div>`).join('')}
+
+      <div class="row-label">ASSET</div>
+      ${group.map(u => `<div class="cell shade">${renderCell(u[assetKey])}</div>`).join('')}
+
+      <div class="row-label">SERVICES</div>
+      ${group.map(u => `<div class="cell">${renderCell(u.services)}</div>`).join('')}
+
+      <div class="row-label">CLIENT NEED</div>
+      ${group.map(u => `<div class="cell shade">${renderCell(u.clientNeed)}</div>`).join('')}
+    </div>`;
+  }).join('');
+}
+
+loadJSON('assets/data/explore_tables.json').then(data => {
+  document.getElementById('advisory-tables').innerHTML = renderTableGroup(data.advisory, 'advisory');
+  document.getElementById('brokerage-tables').innerHTML = renderTableGroup(data.brokerage, 'brokerage');
+});
+</script>
+</body>
+</html>

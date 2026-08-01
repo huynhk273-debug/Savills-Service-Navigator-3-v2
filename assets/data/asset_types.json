@@ -1,0 +1,19 @@
+[
+  { "id": "office", "label": "Office" },
+  { "id": "retail", "label": "Retail" },
+  { "id": "apartment", "label": "Apartment" },
+  { "id": "villa", "label": "Villa" },
+  { "id": "shophouse", "label": "Shophouse" },
+  { "id": "hotel-resort", "label": "Hotel, resort" },
+  { "id": "vacation-villas", "label": "Vacation villas" },
+  { "id": "penthouse", "label": "Penthouse" },
+  { "id": "townhouse", "label": "Townhouse" },
+  { "id": "development-land", "label": "Development land" },
+  { "id": "industrial-land", "label": "Industrial land" },
+  { "id": "warehouse", "label": "Warehouse" },
+  { "id": "factory", "label": "Factory" },
+  { "id": "logistics-land", "label": "Logistics land" },
+  { "id": "plant-machinery", "label": "Plant & Machinery" },
+  { "id": "healthcare", "label": "Healthcare" },
+  { "id": "business-entities", "label": "Business entities" }
+]

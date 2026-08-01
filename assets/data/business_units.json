@@ -1,0 +1,62 @@
+[
+  {
+    "id": "research",
+    "name": "Research",
+    "group": "Advisory",
+    "description": "Comprehensive property research services and real estate services, offering extensive insights into market trends from local to regional and global levels."
+  },
+  {
+    "id": "valuation",
+    "name": "Valuation",
+    "group": "Advisory",
+    "description": "Comprehensive valuation Services to developers, banks, investment funds, and property development companies, offering strategic advice to support decision-making."
+  },
+  {
+    "id": "banking-corporate",
+    "name": "Banking & Corporate",
+    "group": "Advisory",
+    "description": "Comprehensive banking and corporate valuation services designed to support lenders, investors, and corporations in making informed financial decisions."
+  },
+  {
+    "id": "property-management",
+    "name": "Property Management",
+    "group": "Advisory",
+    "description": "Bespoke Operational Consultancy services and Management services tailored to Developer needs at every stage of a project's life."
+  },
+  {
+    "id": "hotel-advisory",
+    "name": "Hotel Advisory",
+    "group": "Advisory",
+    "description": "Strategic Solutions For Resort And Hotel Projects from the research and planning stages through operation and asset disposition."
+  },
+  {
+    "id": "savills-place",
+    "name": "Savills Place",
+    "group": "Advisory",
+    "description": "Building brand identity and strategic frameworks to help projects stand out, maximizing profitability, and establishing a long-term position in the market."
+  },
+  {
+    "id": "commercial-leasing",
+    "name": "Commercial Leasing",
+    "group": "Brokerage",
+    "description": "Leasing consultancy and leasing management enables us to serve international corporations and local enterprises with precision, efficiency, and transparency."
+  },
+  {
+    "id": "residential-sales",
+    "name": "Residential Sales",
+    "group": "Brokerage",
+    "description": "Setting the standards in the sale, purchase and letting of high quality residential property in Vietnam and the wider Asia Pacific region."
+  },
+  {
+    "id": "investment",
+    "name": "Investment",
+    "group": "Brokerage",
+    "description": "End-to-end investment advisory across all major property sectors in Viet Nam, from acquisition and divestment to portfolio optimisation and financial structuring."
+  },
+  {
+    "id": "industrial-services",
+    "name": "Industrial",
+    "group": "Brokerage",
+    "description": "Our experts source your best fit in Vietnam: land, factories, or warehouses for manufacturing, logistics, or investment."
+  }
+]

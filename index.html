@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cross-Selling Navigator | Savills</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/img/savills-logo.png" alt="Savills" class="brand-badge">
+    <span class="brand-name">Cross-Selling<br>Navigator</span>
+  </a>
+  <nav class="main-nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="explore-services.html">Explore Services</a>
+    <a href="service-navigator.html">Service Navigator</a>
+    <a href="contact-directory.html">Contact directory</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero" style="background-image:url('assets/img/hero-home.jpg');">
+    <div class="hero-content">
+      <h1>One Savills<br>Every Opportunity</h1>
+      <p>Connect every client to the right expertise across Savills.</p>
+      <div class="search-bar">
+        <span>🔍</span>
+        <input type="text" placeholder="e.g. My client owns an industrial warehouse and want to lease it" />
+      </div>
+      <div class="hero-actions">
+        <a href="service-navigator.html" class="btn btn-primary">Start the Navigator →</a>
+        <a href="explore-services.html" class="btn btn-secondary">Explore all services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="recent-searches">
+    <div class="recent-searches-head">
+      <h3>🕘 Recent searches</h3>
+      <button class="recent-clear" id="clear-recent" style="display:none;">Clear</button>
+    </div>
+    <div class="chip-row" id="recent-chip-row"></div>
+  </section>
+
+  <h2 class="section-title">Explore all services</h2>
+  <div class="bu-grid" id="bu-grid"></div>
+</main>
+
+<footer class="site-footer">Savills Vietnam — Internal Cross-Selling Navigator (MVP)</footer>
+
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/recent-searches.js"></script>
+<script>
+loadJSON('assets/data/business_units.json').then(units => {
+  const grid = document.getElementById('bu-grid');
+  grid.innerHTML = units.map(u => `
+    <button class="bu-card" data-href="explore-services.html#${u.id}">
+      <h3>${u.name}</h3>
+      <div class="divider"></div>
+      <p>${u.description}</p>
+      <span class="learn-more">Learn more <span class="arrow">▸</span></span>
+    </button>
+  `).join('');
+  grid.querySelectorAll('.bu-card').forEach(card => {
+    card.addEventListener('click', () => { window.location.href = card.dataset.href; });
+  });
+});
+
+renderRecentSearches();
+
+function renderRecentSearches() {
+  const list = getRecentSearches();
+  const row = document.getElementById('recent-chip-row');
+  const clearBtn = document.getElementById('clear-recent');
+  if (!list.length) {
+    row.innerHTML = `<span class="chip-empty">Chưa có lịch sử — dùng Service Navigator để tìm Business Unit, kết quả sẽ tự lưu ở đây.</span>`;
+    clearBtn.style.display = 'none';
+    return;
+  }
+  clearBtn.style.display = '';
+  row.innerHTML = list.map((item, i) => `
+    <span class="chip" data-i="${i}"><span class="chip-icon">🔎</span>${item.assetLabel} · ${item.needLabelShort}</span>
+  `).join('');
+  row.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const item = list[Number(chip.dataset.i)];
+      window.location.href = `service-navigator.html?asset=${encodeURIComponent(item.assetId)}&need=${encodeURIComponent(item.needId)}`;
+    });
+  });
+}
+
+document.getElementById('clear-recent').addEventListener('click', () => {
+  clearRecentSearches();
+  renderRecentSearches();
+});
+</script>
+</body>
+</html>

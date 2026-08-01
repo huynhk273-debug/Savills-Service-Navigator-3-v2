@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service Navigator | Cross-Selling Navigator</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/img/savills-logo.png" alt="Savills" class="brand-badge">
+    <span class="brand-name">Cross-Selling<br>Navigator</span>
+  </a>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="explore-services.html">Explore Services</a>
+    <a href="service-navigator.html" class="active">Service Navigator</a>
+    <a href="contact-directory.html">Contact directory</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero hero-small" style="background-image:url('assets/img/hero-navigator.jpg');">
+    <div class="hero-content">
+      <h1>Service Navigator</h1>
+      <p>Connect every client to the right expertise across Savills.</p>
+    </div>
+  </section>
+
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <div id="step-container">
+    <!-- STEP 1 -->
+    <section id="step-1" class="step-panel">
+      <h2 class="step-heading">What's asset?</h2>
+      <div class="tile-grid" id="asset-grid"></div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section id="step-2" class="step-panel" style="display:none;">
+      <button class="step-back" id="back-to-1">← Back</button>
+      <h2 class="step-heading">What does your client want to do?</h2>
+      <p class="step-subheading">Asset selected: <strong id="selected-asset-label"></strong></p>
+      <div class="need-grid" id="need-grid"></div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section id="step-3" class="step-panel" style="display:none;">
+      <button class="step-back" id="back-to-2">← Back</button>
+      <div id="step-3-content"></div>
+    </section>
+  </div>
+
+  <button class="start-over" id="start-over" style="margin-top:8px;">↺ Start over</button>
+</main>
+
+<footer class="site-footer">Savills Vietnam — Internal Cross-Selling Navigator (MVP)</footer>
+
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/recent-searches.js"></script>
+<script src="assets/js/navigator.js"></script>
+</body>
+</html>

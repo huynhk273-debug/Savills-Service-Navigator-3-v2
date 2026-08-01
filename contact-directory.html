@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Directory | Cross-Selling Navigator</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/img/savills-logo.png" alt="Savills" class="brand-badge">
+    <span class="brand-name">Cross-Selling<br>Navigator</span>
+  </a>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="explore-services.html">Explore Services</a>
+    <a href="service-navigator.html">Service Navigator</a>
+    <a href="contact-directory.html" class="active">Contact directory</a>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="directory-header">
+    <h1>Contact Directory</h1>
+    <p>Every primary contact from the service catalogue.</p>
+    <div class="directory-search">
+      <span>🔍</span>
+      <input type="text" id="contact-search" placeholder="Search by name, department, or position">
+    </div>
+  </div>
+
+  <div class="contact-grid" id="contact-grid"></div>
+</main>
+
+<footer class="site-footer">Savills Vietnam — Internal Cross-Selling Navigator (MVP)</footer>
+
+<script src="assets/js/data-loader.js"></script>
+<script src="assets/js/directory.js"></script>
+</body>
+</html>

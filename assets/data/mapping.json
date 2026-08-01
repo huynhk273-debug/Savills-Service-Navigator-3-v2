@@ -1,0 +1,23 @@
+{
+  "note": "Mỗi asset type map tới danh sách Business Unit có Asset List (Explore Services) khớp. 'Commercial' = Office + Retail theo xác nhận nghiệp vụ. Khi 1 Client Need khớp nhiều BU cùng lúc, áp dụng tieBreakPriority.",
+  "assetToBusinessUnits": {
+    "office": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "commercial-leasing", "investment"],
+    "retail": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "commercial-leasing", "investment"],
+    "apartment": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "residential-sales"],
+    "villa": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "residential-sales"],
+    "shophouse": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "residential-sales"],
+    "penthouse": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "residential-sales"],
+    "townhouse": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "residential-sales"],
+    "hotel-resort": ["hotel-advisory", "investment"],
+    "vacation-villas": ["hotel-advisory"],
+    "development-land": ["research", "valuation", "banking-corporate", "savills-place"],
+    "industrial-land": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "investment", "industrial-services"],
+    "warehouse": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "investment", "industrial-services"],
+    "factory": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "investment", "industrial-services"],
+    "logistics-land": ["research", "valuation", "banking-corporate", "property-management", "savills-place", "investment", "industrial-services"],
+    "plant-machinery": ["banking-corporate"],
+    "healthcare": ["research", "valuation"],
+    "business-entities": ["banking-corporate"]
+  },
+  "tieBreakPriority": ["valuation", "banking-corporate"]
+}
